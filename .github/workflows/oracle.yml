@@ -2,8 +2,12 @@ name: Oracle Free Server Creator
 
 on:
   schedule:
-    - cron: '*/15 * * * *'   # Har 15 minute mein automatic chalega
-  workflow_dispatch:          # Manual run button ke liye
+    - cron: '*/15 * * * *' # Har 15 minute mein automatic chalega
+  workflow_dispatch:       # Manual run button ke liye
+
+concurrency:
+  group: oracle-server-creator
+  cancel-in-progress: false
 
 jobs:
   try-create:
