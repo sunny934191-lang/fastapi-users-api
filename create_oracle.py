@@ -157,7 +157,7 @@ while time.time() < END_TIME:
             if e.status == 429 or "TooManyRequests" in str(e.code):
                 rate_limited = True
                 break
-            time.sleep(3)
+            time.sleep(20)
 
     if time.time() >= END_TIME:
         break
