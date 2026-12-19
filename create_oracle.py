@@ -6,7 +6,7 @@ import oci
 
 # --- SETTINGS ---
 RUN_MINUTES = 25
-RETRY_INTERVAL_SECONDS = 60  # Har request ke beech poora 60 second ka gap
+RETRY_INTERVAL_SECONDS = 120  # Har request ke beech poora 120 second ka gap
 RATE_LIMIT_WAIT_SECONDS = 120  # 429 aane par 2 minute wait
 ALERT_EMAIL = "sunnysocalwork1@gmail.com"
 
